@@ -1,2 +1,13 @@
-# Python-maze-navigator
-Independent learning project with editable source and documented validation limits.
+# Maze Navigator
+
+An original, standalone implementation of the programming project. No course code or media assets are bundled.
+
+Run with Python 3.10 or newer:
+
+    python main.py
+
+Run the behavior checks:
+
+    python -m unittest -v
+
+No external packages are required.
